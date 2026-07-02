@@ -40,7 +40,7 @@ export default function Hero() {
       <div className="relative z-20 w-full flex flex-col md:flex-row min-h-screen">
         
         {/* Text Column - Added min-h-screen and flex-col to allow pushing items to bottom */}
-        <div className="w-full md:w-[50%] lg:w-[45%] px-6 md:px-16 lg:px-24 pt-28 md:pt-28 pb-28 md:pb-12 flex flex-col justify-start md:justify-center min-h-screen">
+        <div className="w-full md:w-[50%] lg:w-[45%] px-6 md:px-16 lg:px-24 pt-28 md:pt-28 pb-36 md:pb-12 flex flex-col justify-start md:justify-center min-h-screen">
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             animate={{ opacity: 1, x: 0 }}
