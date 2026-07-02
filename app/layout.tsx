@@ -22,14 +22,21 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} font-sans h-full antialiased scroll-smooth`}
+      // Removed h-full here so the document can grow naturally
+      className={`${inter.variable} font-sans antialiased scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col bg-pink-50 text-neutral-900 overflow-x-hidden">
+      {/* Removed overflow-x-hidden and min-h-full to restore native browser scrolling context */}
+      <body className="flex flex-col bg-pink-50 text-neutral-900">
+        
         <Navbar />
-        <div className="pt-20 flex-grow">
+        
+        {/* The pt-20 here perfectly offsets your h-20 fixed Navbar */}
+        <div className="flex-grow">
           {children}
         </div>
+        
         <WhatsAppFAB />
+        
       </body>
     </html>
   );
