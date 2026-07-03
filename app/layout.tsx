@@ -23,10 +23,10 @@ export default function RootLayout({
     <html
       lang="en"
       // Removed h-full here so the document can grow naturally
-      className={`${inter.variable} font-sans antialiased scroll-smooth`}
+      className={`${inter.variable} font-sans antialiased scroll-smooth overflow-x-hidden w-full`}
     >
       {/* Removed overflow-x-hidden and min-h-full to restore native browser scrolling context */}
-      <body className="flex flex-col bg-pink-50 text-neutral-900">
+      <body className="flex flex-col bg-pink-50 text-neutral-900 overflow-x-hidden">
         
         <Navbar />
         
